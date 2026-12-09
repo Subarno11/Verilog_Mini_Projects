@@ -18,14 +18,14 @@ output reg [7:0] data_out
             end
         end
 
-        else if(wr_enb && !full) begin
+        if(wr_enb && full == 0) begin
             mem[wr_ptr] <= data_in;
             wr_ptr <= wr_ptr + 1'b1; 
         end
 
-        else if(rd_enb && !empty) begin
+        if(rd_enb && empty == 0) begin
             data_out <= mem[rd_ptr];
-            rd_ptr <= rd_ptr + 1;
+            rd_ptr <= rd_ptr + 1'b1;
         end
     end
 
