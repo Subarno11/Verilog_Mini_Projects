@@ -1,0 +1,277 @@
+$date
+	Sat Dec 12 00:15:15 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module RAM_tb $end
+$var wire 8 ! data [7:0] $end
+$var reg 5 " addr [4:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ cs0 $end
+$var reg 1 % cs1 $end
+$var reg 1 & cs2 $end
+$var reg 1 ' cs3 $end
+$var reg 8 ( data_temp [7:0] $end
+$var reg 1 ) out_enb $end
+$var reg 1 * rst $end
+$var reg 1 + wr_enb $end
+$scope module ram0 $end
+$var wire 5 , addr [4:0] $end
+$var wire 1 # clk $end
+$var wire 1 $ cs $end
+$var wire 8 - data [7:0] $end
+$var wire 8 . mem_0 [7:0] $end
+$var wire 8 / mem_1 [7:0] $end
+$var wire 8 0 mem_2 [7:0] $end
+$var wire 8 1 mem_3 [7:0] $end
+$var wire 8 2 mem_4 [7:0] $end
+$var wire 8 3 mem_5 [7:0] $end
+$var wire 8 4 mem_6 [7:0] $end
+$var wire 8 5 mem_7 [7:0] $end
+$var wire 1 ) out_enb $end
+$var wire 1 * rst $end
+$var wire 1 + wr_enb $end
+$var reg 8 6 temp_data [7:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 7 i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module ram1 $end
+$var wire 5 8 addr [4:0] $end
+$var wire 1 # clk $end
+$var wire 1 % cs $end
+$var wire 8 9 data [7:0] $end
+$var wire 8 : mem_0 [7:0] $end
+$var wire 8 ; mem_1 [7:0] $end
+$var wire 8 < mem_2 [7:0] $end
+$var wire 8 = mem_3 [7:0] $end
+$var wire 8 > mem_4 [7:0] $end
+$var wire 8 ? mem_5 [7:0] $end
+$var wire 8 @ mem_6 [7:0] $end
+$var wire 8 A mem_7 [7:0] $end
+$var wire 1 ) out_enb $end
+$var wire 1 * rst $end
+$var wire 1 + wr_enb $end
+$var reg 8 B temp_data [7:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 C i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module ram2 $end
+$var wire 5 D addr [4:0] $end
+$var wire 1 # clk $end
+$var wire 1 & cs $end
+$var wire 8 E data [7:0] $end
+$var wire 8 F mem_0 [7:0] $end
+$var wire 8 G mem_1 [7:0] $end
+$var wire 8 H mem_2 [7:0] $end
+$var wire 8 I mem_3 [7:0] $end
+$var wire 8 J mem_4 [7:0] $end
+$var wire 8 K mem_5 [7:0] $end
+$var wire 8 L mem_6 [7:0] $end
+$var wire 8 M mem_7 [7:0] $end
+$var wire 1 ) out_enb $end
+$var wire 1 * rst $end
+$var wire 1 + wr_enb $end
+$var reg 8 N temp_data [7:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 O i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module ram3 $end
+$var wire 5 P addr [4:0] $end
+$var wire 1 # clk $end
+$var wire 1 ' cs $end
+$var wire 8 Q data [7:0] $end
+$var wire 8 R mem_0 [7:0] $end
+$var wire 8 S mem_1 [7:0] $end
+$var wire 8 T mem_2 [7:0] $end
+$var wire 8 U mem_3 [7:0] $end
+$var wire 8 V mem_4 [7:0] $end
+$var wire 8 W mem_5 [7:0] $end
+$var wire 8 X mem_6 [7:0] $end
+$var wire 8 Y mem_7 [7:0] $end
+$var wire 1 ) out_enb $end
+$var wire 1 * rst $end
+$var wire 1 + wr_enb $end
+$var reg 8 Z temp_data [7:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 [ i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx [
+bx Z
+bx Y
+bx X
+bx W
+bx V
+bx U
+bx T
+bx S
+bx R
+bz Q
+b0 P
+bx O
+bx N
+bx M
+bx L
+bx K
+bx J
+bx I
+bx H
+bx G
+bx F
+bz E
+b0 D
+bx C
+bx B
+bx A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bz 9
+b0 8
+bx 7
+bx 6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+bz -
+b0 ,
+0+
+0*
+0)
+b0 (
+0'
+0&
+0%
+1$
+0#
+b0 "
+bz !
+$end
+#5
+1#
+#10
+1*
+0#
+#15
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+b0 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+b0 H
+b0 G
+b0 F
+b0 Y
+b0 X
+b0 W
+b0 V
+b0 U
+b0 T
+b0 S
+b0 R
+b1000 7
+b1000 C
+b1000 O
+b1000 [
+1#
+#20
+0*
+0#
+#25
+b0 6
+1#
+#30
+b1111 !
+b1111 -
+b1111 9
+b1111 E
+b1111 Q
+b1111 (
+1+
+0#
+#35
+b1111 .
+1#
+#40
+b101 !
+b101 -
+b101 9
+b101 E
+b101 Q
+1%
+0$
+b101 (
+b1001 "
+b1001 ,
+b1001 8
+b1001 D
+b1001 P
+0#
+#45
+b101 ;
+1#
+#50
+bx !
+bx -
+bx 9
+bx E
+bx Q
+1)
+0+
+0#
+#55
+b101 !
+b101 -
+b101 9
+b101 E
+b101 Q
+b101 B
+1#
+#60
+0#
+#65
+1#
+#70
+0#
+#75
+1#
+#76
