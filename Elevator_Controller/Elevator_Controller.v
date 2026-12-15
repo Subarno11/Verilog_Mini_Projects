@@ -46,10 +46,10 @@ module Elevator_Controller (
         if(rst)
             current_floor <= 2'b00;
         
-        else if(ps == move_up_state) begin
+        else if(ps == move_up_state && target_floor > current_floor) begin
             current_floor <= current_floor + 1'b1;
         end
-        else if(ps == move_down_state)
+        else if(ps == move_down_state && target_floor < current_floor)
             current_floor <= current_floor - 1'b1;
 
         else if(ps == emergency_state)
