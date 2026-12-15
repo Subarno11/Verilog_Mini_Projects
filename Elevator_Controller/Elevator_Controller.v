@@ -126,6 +126,7 @@ module Elevator_Controller (
             move_up_state : move_up = 1'b1;
             move_down_state : move_down = 1'b1;
             idle : motor_stop = 1'b1;
+            emergency_state : motor_stop = 1'b1;
         endcase
     end
 endmodule
